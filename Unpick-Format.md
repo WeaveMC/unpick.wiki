@@ -16,7 +16,7 @@ Defines a constant field. Valid types for constant fields are `int`, `long`, `fl
         * **group** - A continuous sequence of non-whitespace characters used to group constant definitions. Constant definitions and flag definitions cannot be in the same group.
         * **owner** - The fully qualified name of the class containing the constant field, with all periods (.) replaced with forward slashes (/).
         * **name** - The identifier of the constant field.
-        * **descriptor** - The type descriptor of the constant field, formatted according to [JVMS 4.3.2].(https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.3.2)
+        * **descriptor** - The type descriptor of the constant field, formatted according to [JVMS 4.3.2](https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-4.html#jvms-4.3.2).
         * **value** - The value of the constant field. Integer values must be in base 10.
     * Examples:
         * `constant foo_group example/Constants FOO I 3`
